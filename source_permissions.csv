@@ -1,0 +1,4 @@
+provider,purpose,terms_url,access,storage,export,attribution,decision,approver
+Google Places,Business data lookup,https://developers.google.com/maps/documentation/places/web-service/policies,Not approved,Not approved,Not approved,Review required,DISABLED,Pending
+LinkedIn,Professional business information,https://learn.microsoft.com/en-us/linkedin/,Not approved,Not approved,Not approved,Review required,DISABLED,Pending
+IndiaMART,Seller integration,https://seller.indiamart.com/,Not approved,Not approved,Not approved,Review required,DISABLED,Pending

@@ -1,0 +1,6 @@
+name,country,city,industry,source_ref
+ABC Hotel,India,Goa,Hospitality,SRC001
+XYZ Cafe,India,Mumbai,Food,SRC002
+City Store,India,Pune,Retail,SRC003
+Tech Hub,India,Delhi,Technology,SRC004
+,India,Goa,Hospitality,SRC005
